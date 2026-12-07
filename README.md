@@ -72,8 +72,8 @@ O arquivo deve se chamar `databasemodel.xlsx` e ter estas duas colunas:
 
 | ITEM | DESCRICAO |
 |---|---|
-| 7891000100103 | Parafuso sextavado zincado M8 x 40 mm caixa com 100 unidades |
-| 7891000200209 | Luva de segurança nitrílica tamanho G |
+| 10010001 | Parafuso sextavado zincado M8 x 40 mm caixa com 100 unidades |
+| 10010002 | Luva de segurança nitrílica tamanho G |
 
 **3. Execute**
 
@@ -83,8 +83,8 @@ python script.py
 
 ```text
 Você quer apenas uma etiqueta? (sim/nao) nao
-Gerando etiqueta 1 de 2: 7891000100103
-Gerando etiqueta 2 de 2: 7891000200209
+Gerando etiqueta 1 de 2: 10010001
+Gerando etiqueta 2 de 2: 10010002
 Processo Finalizado com Sucesso!
 ```
 
