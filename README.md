@@ -83,18 +83,10 @@ python script.py
 
 ```text
 Você quer apenas uma etiqueta? (sim/nao) nao
-<<<<<<< HEAD
-Gerando etiqueta 1 de 8: 7891000100103
-Gerando etiqueta 2 de 8: 7891000200209
+Gerando etiqueta 1 de 8: 10010001
+Gerando etiqueta 2 de 8: 10010002
 ...
 Gerando etiqueta 8 de 8: 10010008
-||||||| 1eb9e9d
-Gerando etiqueta 1 de 2: 7891000100103
-Gerando etiqueta 2 de 2: 7891000200209
-=======
-Gerando etiqueta 1 de 2: 10010001
-Gerando etiqueta 2 de 2: 10010002
->>>>>>> devin/1796649531-readme-novo
 Processo Finalizado com Sucesso!
 ```
 
