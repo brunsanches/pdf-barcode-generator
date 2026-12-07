@@ -63,12 +63,12 @@ Cada página do PDF tem exatamente o tamanho da etiqueta física (100 x 40 mm), 
 ```bash
 git clone https://github.com/brunsanches/pdf-barcode-generator.git
 cd pdf-barcode-generator
-pip install pandas reportlab openpyxl
+pip install -r requirements.txt
 ```
 
-**2. Coloque a planilha na pasta do projeto**
+**2. Prepare a planilha**
 
-O arquivo deve se chamar `databasemodel.xlsx` e ter estas duas colunas:
+O repositório já traz uma `databasemodel.xlsx` de exemplo, com 8 itens fictícios, então você pode executar direto para testar. Para usar os seus dados, substitua o conteúdo dela mantendo o nome do arquivo e estas duas colunas:
 
 | ITEM | DESCRICAO |
 |---|---|
@@ -83,8 +83,10 @@ python script.py
 
 ```text
 Você quer apenas uma etiqueta? (sim/nao) nao
-Gerando etiqueta 1 de 2: 7891000100103
-Gerando etiqueta 2 de 2: 7891000200209
+Gerando etiqueta 1 de 8: 7891000100103
+Gerando etiqueta 2 de 8: 7891000200209
+...
+Gerando etiqueta 8 de 8: 7891000800805
 Processo Finalizado com Sucesso!
 ```
 
@@ -103,7 +105,6 @@ Os ajustes ficam no início do `script.py`:
 
 ## Próximos passos
 
-* [ ] Planilha de exemplo e `requirements.txt` no repositório
 * [ ] Quebra de linha da descrição por palavra, sem cortar no meio
 * [ ] Nome da planilha e do PDF informados por argumento na linha de comando
 * [ ] Várias etiquetas por folha A4
