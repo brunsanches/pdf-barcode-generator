@@ -19,7 +19,7 @@
 
 Montar etiquetas de estoque à mão é lento e cada digitação é uma chance de erro. Este script lê os itens de uma planilha e gera, em um único PDF pronto para impressão, uma etiqueta padronizada por item, com descrição, código de barras **Code 128** e o código legível logo abaixo.
 
-Foi o meu primeiro projeto de automação de uma tarefa real, criado do zero durante meu estágio em TI: uma base de mais de 4.000 registros virou mais de 4.000 etiquetas em minutos, substituindo um processo manual.
+Foi o meu primeiro projeto de automação de uma tarefa real, criado do zero durante meu estágio em TI. O programa processou 3.800 registros de inventário e gerou mais de 4.000 etiquetas em minutos, substituindo um processo manual.
 
 ## Como funciona
 
